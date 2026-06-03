@@ -70,4 +70,3 @@ Exames: botões que servem de filtros para visualizar os exames.
 <br>
 <img width="496" height="673" alt="Captura de tela 2026-06-03 142211" src="https://github.com/user-attachments/assets/6372a5e4-f352-4621-b830-fb725aa84d97" />
 <br>
->>>>>>> 081ae8a87f44decf7496833370ece80d249a2d41
